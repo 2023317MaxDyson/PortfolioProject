@@ -1,0 +1,8 @@
+{
+  "name": "Max Dyson Portfolio",
+  "description": "Portfolio website showcasing projects, experience, and skills of Max Dyson.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
