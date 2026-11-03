@@ -2,12 +2,19 @@ import { useState, useMemo } from "react";
 import { ArrowUpRight, Search, Sparkles, FolderGit2, ExternalLink, Maximize2, X } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
+import simplecalPreview from "../assets/images/simplecal_preview_1792785285420.jpg";
+import simsPreview from "../assets/images/sims_preview_1792785285528.jpg";
+import fakeStorePreview from "../assets/images/fakestore_preview_1792785286730.jpg";
+import aceitPreview from "../assets/images/aceit_dashboard_preview_1792785287079.jpg";
+import tasksPreview from "../assets/images/tasks_preview_1792785287396.jpg";
+
+
 const defaultProjects = [
   {
     id: "simplecal",
     title: "SimpleCal",
     description: "SimpleCal is a full-stack calendar application for managing events, tasks, and appointments. Built with React, TypeScript, SCSS, Node.js, Express, and MongoDB, it features authentication, search, filtering, and Google Gemini AI-powered scheduling assistance.",
-    image: "/src/assets/images/simplecal_preview_1792785285420.jpg",
+    image: simplecalPreview,
     tags: ["React", "TypeScript", "SCSS", "MongoDB", "Node.js", "Express.js", "JWT", "REST API", "Google Gemini AI API"],
     category: "Full Stack",
     link: "https://simplecalwebsite.netlify.app/",
@@ -18,7 +25,7 @@ const defaultProjects = [
     id: "sims",
     title: "Student Information Management System",
     description: "Secure administrative portal for managing student records, grade tracking, and class enrollments with role-based authentication and database CRUD workflows.",
-    image: "/src/assets/images/sims_preview_1792785285528.jpg",
+    image: simsPreview,
     tags: ["PHP", "MySQL", "Tailwind CSS", "HTML5"],
     category: "Backend / Database",
     link: "https://github.com/2023317MaxDyson",
@@ -29,7 +36,7 @@ const defaultProjects = [
     id: "fake-store",
     title: "ReactFakeStore",
     description: "Modern e-commerce showcase featuring product search, category filtering, cart management, and instant price calculation using external REST APIs.",
-    image: "/src/assets/images/fakestore_preview_1792785286730.jpg",
+    image: fakeStorePreview,
     tags: ["React", "Tailwind CSS", "Fake Store API"],
     category: "Frontend",
     link: "https://github.com/2023317MaxDyson",
@@ -40,7 +47,7 @@ const defaultProjects = [
     id: "aceit-dashboard",
     title: "Admin Analytics Dashboard",
     description: "Data-driven business analytics dashboard providing interactive data visualization, real-time metrics, user activity monitoring, and JWT authentication flows.",
-    image: "/src/assets/images/aceit_dashboard_preview_1792785287079.jpg",
+    image: aceitPreview,
     tags: ["React", "Tailwind CSS", "Chart.js", "Node.js"],
     category: "Frontend",
     link: "https://github.com/2023317MaxDyson",
@@ -51,7 +58,7 @@ const defaultProjects = [
     id: "task-tracker",
     title: "DevSprint Task Manager",
     description: "Agile project board with drag-and-drop task prioritization, markdown issue documentation, sprint planning, and local persistence.",
-    image: "/src/assets/images/tasks_preview_1792785287396.jpg",
+    image: tasksPreview,
     tags: ["React", "TypeScript", "Tailwind CSS"],
     category: "Frontend",
     link: "https://github.com/2023317MaxDyson",
