@@ -2,11 +2,13 @@ const experiences = [{
   period: "Jan 2025 - Apr 2025",
   role: "Frontend Developer",
   company: "Aceit Digital Inc",
-  description: "Developed admin and business dashboards, optimizing the display of platform data and user activities. Implemented secure authentication workflows, integrated RESTful APIs, and collaborated with backend developers to ensure reliable data flow, error handling, and effective solutions to technical issues.",
-  technology: ["React, CSS, Node.js, Express.js"],
+  description: "Developed admin and business dashboards using React and CSS to display platform data and user activities. Integrated RESTful APIs, implemented authentication workflows, and collaborated with backend developers to troubleshoot issues and improve data reliability and error handling.",
+  technology: ["React, CSS, Node.js, Express.js, REST API"],
   current: false
 }
 ]
+
+
 
 export const Experience = () => {
   return (

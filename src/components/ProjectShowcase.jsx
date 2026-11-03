@@ -6,11 +6,11 @@ const defaultProjects = [
   {
     id: "simplecal",
     title: "SimpleCal",
-    description: "A responsive calendar application that lets users schedule, search, and filter events by category. Highlights event-heavy dates and features smooth month navigation.",
+    description: "SimpleCal is a full-stack calendar application for managing events, tasks, and appointments. Built with React, TypeScript, SCSS, Node.js, Express, and MongoDB, it features authentication, search, filtering, and Google Gemini AI-powered scheduling assistance.",
     image: "/src/assets/images/simplecal_preview_1792785285420.jpg",
-    tags: ["React", "SCSS", "MongoDB", "Node.js", "Express.js"],
+    tags: ["React", "TypeScript", "SCSS", "MongoDB", "Node.js", "Express.js", "JWT", "REST API", "Google Gemini AI API"],
     category: "Full Stack",
-    link: "https://github.com/2023317MaxDyson/SimpleCal",
+    link: "https://simplecalwebsite.netlify.app/",
     github: "https://github.com/2023317MaxDyson/SimpleCal",
     featured: true,
   },
@@ -30,10 +30,10 @@ const defaultProjects = [
     title: "ReactFakeStore",
     description: "Modern e-commerce showcase featuring product search, category filtering, cart management, and instant price calculation using external REST APIs.",
     image: "/src/assets/images/fakestore_preview_1792785286730.jpg",
-    tags: ["React", "Bootstrap", "REST API", "JavaScript"],
+    tags: ["React", "Tailwind CSS", "Fake Store API"],
     category: "Frontend",
     link: "https://github.com/2023317MaxDyson",
-    github: "https://github.com/2023317MaxDyson",
+    github: "https://github.com/2023317MaxDyson/FakeStore",
     featured: false,
   },
   {
@@ -57,18 +57,7 @@ const defaultProjects = [
     link: "https://github.com/2023317MaxDyson",
     github: "https://github.com/2023317MaxDyson",
     featured: false,
-  },
-  {
-    id: "api-service",
-    title: "RESTful Authentication Microservice",
-    description: "Robust backend microservice providing secure authentication endpoints, refresh token rotation, bcrypt password hashing, and rate limiting.",
-    image: "/src/assets/images/api_docs_preview_1792785287817.jpg",
-    tags: ["Node.js", "Express.js", "JWT", "Docker"],
-    category: "Backend / Database",
-    link: "https://github.com/2023317MaxDyson",
-    github: "https://github.com/2023317MaxDyson",
-    featured: false,
-  },
+  }
 ];
 
 export const ProjectShowcase = ({
@@ -275,7 +264,7 @@ export const ProjectShowcase = ({
 
                     {project.featured && (
                       <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-primary bg-primary/10 border border-primary/20 px-2 py-0.5 rounded-full">
-                        <Sparkles className="w-3 h-3" /> Featured
+                        <Sparkles className="w-3 h-3" /> Features AI Integration
                       </span>
                     )}
                   </div>
